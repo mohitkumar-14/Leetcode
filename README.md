@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/mohitkumar-14/Leetcode/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/mohitkumar-14/Leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/mohitkumar-14/Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0493-reverse-pairs](https://github.com/mohitkumar-14/Leetcode/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/mohitkumar-14/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/mohitkumar-14/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0853-car-fleet](https://github.com/mohitkumar-14/Leetcode/tree/master/0853-car-fleet) |
@@ -158,10 +159,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/mohitkumar-14/Leetcode/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/mohitkumar-14/Leetcode/tree/master/0493-reverse-pairs) |
 ## Merge Sort
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/mohitkumar-14/Leetcode/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/mohitkumar-14/Leetcode/tree/master/0493-reverse-pairs) |
 ## Queue
 |  |
 | ------- |
@@ -228,4 +231,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mohitkumar-14/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/mohitkumar-14/Leetcode/tree/master/0493-reverse-pairs) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/mohitkumar-14/Leetcode/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/mohitkumar-14/Leetcode/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/mohitkumar-14/Leetcode/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/mohitkumar-14/Leetcode/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
